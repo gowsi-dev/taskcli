@@ -41,6 +41,3 @@ Build a CLI app to track your tasks and manage your to-do list.
     Adding a new task
         task-cli add "Buy groceries"
     Output: Task added successfully (ID: 1)
-
-# Full project description page url
-    https://roadmap.sh/projects/task-tracker
